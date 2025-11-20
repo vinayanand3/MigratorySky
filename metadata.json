@@ -1,0 +1,5 @@
+{
+  "name": "MigratorySky",
+  "description": "A 3D interactive visualization of bird migration paths powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
